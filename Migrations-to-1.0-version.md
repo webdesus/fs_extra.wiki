@@ -10,7 +10,7 @@ Affordable solutions:
 - **Retry** - Try again current operation.
 - **Abort** - Abort current operation.
 
-# Real life case
+# Real case from life 
 Sometimes you wanna copy some files from one place to another. But some file can already exist to destination path, and some files we want overwrite, some files doesn't. Now you can check files on rules when error occur. This case very frequently happen in file managers system like Total Commander, Midnight Commander and etc.
 
 # From 0.x.x to 1.x.x
